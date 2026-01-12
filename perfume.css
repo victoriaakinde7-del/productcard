@@ -1,0 +1,120 @@
+
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+/*Fonts Styles*/
+body {
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6efe9;
+}
+
+/* Page Centering */
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Card Styles */
+.product-card {
+    background: #fff;
+    max-width: 600px;
+    display : flex;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Image Styles */
+
+.product-image {
+    flex: 1;
+}
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Product Details Styles */
+.product-details {
+    flex: 1;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.category {
+    color: #797777;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.product-details h1 {
+    font-size: 24px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 14px;
+    color: #5b5b5b;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Price Styles */
+.price{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.current {
+    font-size: 26px;
+    color: #3f8666;
+    font-weight: bold;
+}
+
+.old {
+    font-size: 14px;
+    color: #999;
+    text-decoration: line-through;
+}
+/* Button Styles */
+.btn {
+    background-color: #3f8666;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #244d43;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .product-card {
+        flex-direction: column;
+    }
+    .product-image {
+        height: 250px;
+    }
+    .product-details {
+        padding: 20px;
+    }
+}
