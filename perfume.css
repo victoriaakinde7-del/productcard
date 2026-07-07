@@ -1,4 +1,6 @@
 
+@import "tailwindcss";
+
 /* Reset some default styles */
 * {
     margin: 0;
